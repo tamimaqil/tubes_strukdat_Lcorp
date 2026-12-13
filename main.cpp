@@ -167,6 +167,7 @@ int main() {
         jumlahAgen++;
         cout << "agen " << namaAgen << "rank: " << rankAgen << "telah ditambah";
         PauseClear();
+        }
     }else{
         adrAbno targetBreach = breach.head->targetAbno;
         int targetrisk = Jresiko(targetBreach->info.riskLevel);
@@ -228,6 +229,6 @@ int main() {
         }
     }
 }
-}
+
 return 0;
 }
