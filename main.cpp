@@ -53,14 +53,14 @@ int main() {
             }
             int targetRisk = Jresiko(target->info.riskLevel);
             cout << "\npilih agen untuk kerja: "<< target->info.nama << "(risk lvl: " << targetRisk << "):\n";
-            for(int i = 0; i <= 2; i++) {
+            for(int i = 0; i < jumlahAgen; i++) {
                 cout << " " << (i + 1) << " {"<< DaftarAgen[i].nama << "| rank:" << DaftarAgen[i].rank << "}\n";
 
             }
             int pilihAgent;
             cout << "pilih Agent: ";
             cin >> pilihAgent;
-            if(pilihAgent < 1 || pilihAgent > 3) {
+            if(pilihAgent < 1 || pilihAgent > jumlahAgen) {
                 cout << "agen tidak ditemukan";
                 continue;
             }
@@ -190,14 +190,14 @@ int main() {
         showBreachqueue(breach);
 
         cout << "\n agent yang tersedia:\n";
-        for(int i = 0; i < 3; i++) {
+        for(int i = 0; i < jumlahAgen; i++) {
             cout << " " << (i + 1) << ". " << DaftarAgen[i].nama << " "<< "rank: " << DaftarAgen[i].rank << "\n";
             }
 
             int pilihAgen;
             cout << "pilih agen: ";
             cin >> pilihAgen;
-            if(pilihAgen < 1 || pilihAgen > 3) {
+            if(pilihAgen < 1 || pilihAgen > jumlahAgen) {
                 cout << "pilihan tidak valid";
                 continue;
         }
